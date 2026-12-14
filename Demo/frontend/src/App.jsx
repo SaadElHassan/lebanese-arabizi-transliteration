@@ -61,8 +61,7 @@ export default function App() {
           {error && <div className="error-message" role="alert">{error}</div>}
           <div className="examples"><span>Try an example:</span>{examples.map(example => <button key={example} disabled={loading} onClick={() => handleInputChange(example)}>{example}</button>)}</div>
         </section>
-        <section className="metrics"><div className="metric"><span>Validation Exact Match</span><strong>44.13%</strong></div><div className="metric"><span>Validation Character Error Rate</span><strong>18.16%</strong></div><div className="metric"><span>Model Architecture</span><strong>ATAR-BiLSTM</strong></div></section>
-        <p className="benchmark-note">Selected ATAR-BiLSTM validation results on 281 words (beam size 4). Word-level inference; not live demo metrics.</p>
+        <section className="metrics"><div className="metric"><span>Model Architecture</span><strong>ATAR-BiLSTM</strong></div></section>
       </main>
       <footer><strong>American University of Beirut</strong><p>CMPS 364 — Advanced Machine Learning</p><p>Saad El Hassan &amp; Ayman Kacan</p></footer>
     </div>
