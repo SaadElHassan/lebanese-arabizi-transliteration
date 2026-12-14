@@ -1,0 +1,15 @@
+configuration,exact_count,cer_pct,rows,em_pct,reference_characters
+Fixed rules,27,41.71,281,9.61,1321
+ByT5 Lebanese only,0,83.57,281,0.0,1321
+ByT5 pilot transfer,12,60.33,281,4.27,1321
+ByT5 full transfer,94,24.3,281,33.45,1321
+ByT5 tuned,108,20.82,281,38.43,1321
+ATAR-LSTM,100,20.67,281,35.59,1321
+ATAR-BiLSTM,114,17.87,281,40.57,1321
+AraT5-MSA initial,0,96.06,281,0.0,1321
+AraT5-MSA recovery,0,94.85,281,0.0,1321
+AraT5v2,53,37.47,281,18.86,1321
+Public ByT5,76,26.95,281,27.05,1321
+ChatGPT zero-shot,162,14.16,281,57.65,1321
+DeepSeek zero-shot,140,17.18,281,49.82,1321
+Gemini zero-shot,189,9.84,281,67.26,1321
